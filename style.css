@@ -1,0 +1,23 @@
+.spinner-border{
+
+
+    display: none;
+}
+#display{
+    
+padding-top: 20px;
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+align-content: center;
+justify-content: center;
+
+}
+
+.bg-primary{
+
+justify-content: center;
+align-content: center;
+
+
+}
